@@ -82,3 +82,17 @@ Se utilizó IA como apoyo para estructura, revisión y documentación. El equipo
 
 ## SEO
 Los `title`, metadescripciones, `sitemap.xml` y `robots.txt` contienen configuración inicial. Los archivos de sitemap requieren la URL pública real antes de desplegar.
+## Instalación y ejecución
+
+### Requisitos
+- Node.js
+- Visual Studio Code
+- Extensión Live Server (recomendada)
+
+### Preparar el proyecto
+
+Instalar las dependencias:
+
+```bash
+npm install
+npm run build:css
