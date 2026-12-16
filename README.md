@@ -5,14 +5,14 @@ Tienda web académica ficticia de prendas de alpaca, ambientada en Puno, Perú.
 ## Tecnologías
 - HTML5 semántico.
 - CSS3 con Flexbox, Grid, variables y media queries.
-- Tailwind CSS mediante CDN para utilidades de interfaz.
+- Tailwind CSS 3.4.17 compilado localmente mediante CLI.
 - JavaScript para DOM, validaciones, componentes y almacenamiento local.
 - JSON leído con `fetch()` para el catálogo.
 
 ## Requisitos
 - Node.js 18 o superior (solo para ejecutar las pruebas unitarias incluidas).
 - Visual Studio Code y Live Server (recomendado para servir los archivos).
-- Conexión a Internet para cargar Tailwind CSS por CDN y Google Fonts.
+- Conexión a Internet para cargar Google Fonts.
 
 ## Ejecutar el sitio
 1. Descomprimir la carpeta `alpaka-wasi`.
@@ -69,7 +69,8 @@ alpaka-wasi/
 La empresa, precios, productos, perfiles y testimonios son ficticios y de uso académico. Los rangos de tallas son una tabla didáctica de muestra y no deben presentarse como recomendación comercial validada. El formulario no envía ni almacena información. El botón de WhatsApp queda pendiente de un número autorizado; no se inventó uno.
 
 ## Antes de publicar
-- Reemplazar el dominio de ejemplo en `sitemap.xml` y `robots.txt` por la URL HTTPS definitiva.
+- Verificar que sitemap.xml y robots.txt apunten a la URL pública de GitHub Pages:
+  https://diegogood2004.github.io/alpaka-wasi-proyecto-final/
 - Revisar licencias y completar `docs/05-creditos-y-bitacora-ia.md`.
 - Ejecutar y registrar la matriz de pruebas.
 - Generar reportes reales de Lighthouse antes y después.
@@ -81,7 +82,11 @@ La empresa, precios, productos, perfiles y testimonios son ficticios y de uso ac
 Se utilizó IA como apoyo para estructura, revisión y documentación. El equipo debe verificar, comprender y adaptar el código, registrar los prompts, correcciones y fuentes, y declarar su uso en el informe y README.
 
 ## SEO
-Los `title`, metadescripciones, `sitemap.xml` y `robots.txt` contienen configuración inicial. Los archivos de sitemap requieren la URL pública real antes de desplegar.
+- Las siete páginas incluyen títulos y metadescripciones.
+- `sitemap.xml` contiene las URL públicas de las siete páginas.
+- `robots.txt` permite el rastreo e identifica la ubicación del sitemap.
+- Sitio publicado mediante GitHub Pages:
+  https://diegogood2004.github.io/alpaka-wasi-proyecto-final/
 ## Instalación y ejecución
 
 ### Requisitos
