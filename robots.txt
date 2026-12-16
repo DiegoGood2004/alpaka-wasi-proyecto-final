@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://example.com/alpaka-wasi/sitemap.xml
+
+Sitemap: https://diegogood2004.github.io/alpaka-wasi-proyecto-final/sitemap.xml
