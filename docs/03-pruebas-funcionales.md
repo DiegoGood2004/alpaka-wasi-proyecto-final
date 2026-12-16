@@ -41,3 +41,23 @@ Las pruebas automatizadas cubren la estructura de las siete páginas, metadatos 
 | Microsoft Edge o Firefox | 320, 768 y 1024 px | **Pendiente** — ejecutar al menos una segunda prueba de navegador. |
 
 Registrar fecha, navegador, resolución y capturas reales antes de marcar los casos pendientes como aprobados.
+
+## Pruebas automatizadas adicionales
+
+El proyecto utiliza Node.js y el módulo `node:test`.
+
+Para ejecutar las pruebas desde la raíz:
+
+```bash
+npm test
+npm run check
+@'
+
+## Ejecución de pruebas automatizadas
+
+Comandos:
+- npm test
+- npm run check
+
+Las pruebas cubren estructura HTML, catálogo JSON, SEO, formulario, accesibilidad y guía de tallas.
+
