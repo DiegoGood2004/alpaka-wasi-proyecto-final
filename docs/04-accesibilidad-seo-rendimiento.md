@@ -1,35 +1,8 @@
-# Lista de verificación de accesibilidad, SEO y rendimiento
+# Accesibilidad, SEO y rendimiento — Alpaka Wasi
 
-## Accesibilidad (R15 / C9)
-- [ ] Ejecutar WAVE o axe en las siete páginas.
-- [ ] Corregir todos los errores detectados y revisar advertencias.
-- [ ] Verificar contraste de texto y controles conforme a WCAG AA.
-- [ ] Navegar por todos los componentes usando solo teclado.
-- [ ] Confirmar foco visible y orden lógico.
-- [ ] Verificar nombre accesible de botones e inputs.
-- [ ] Confirmar que `aria-expanded`, `aria-pressed` y `aria-live` reflejen el estado real.
-- [ ] Volver a ejecutar la auditoría tras las correcciones.
+## 1. Resultados Lighthouse móvil
 
-## SEO y rendimiento (R14 / C8)
-- [ ] Confirmar título y meta descripción únicos en las siete páginas.
-- [ ] Reemplazar el dominio de ejemplo en `sitemap.xml` y `robots.txt` tras publicar.
-- [ ] Confirmar que cada página importante sea enlazable desde navegación interna.
-- [ ] Revisar textos alternativos descriptivos.
-- [ ] Medir Lighthouse móvil y escritorio antes de optimizar.
-- [ ] Optimizar imágenes y revisar `srcset`, `sizes`, dimensiones y `loading`.
-- [ ] Repetir Lighthouse y conservar los reportes reales antes/después.
-
-## Pruebas cruzadas (R16 / C10)
-- [ ] Chrome actualizado.
-- [ ] Segundo navegador (Firefox o Edge).
-- [ ] 320 px, 768 px y 1024 px.
-- [ ] Comprobar enlaces, imágenes, carga JSON, formularios y navegación.
-- [ ] Registrar fecha, navegador, resolución, resultado y observaciones.
-
-Los resultados y puntuaciones deben completarse únicamente después de realizar las pruebas.
-## Resultados obtenidos en el proyecto
-
-### Lighthouse móvil
+Valores reportados por el equipo tras dos mediciones de Lighthouse móvil. No se adjuntaron los archivos HTML/PDF de las auditorías al repositorio, por lo que deben conservarse como capturas o reportes exportados si el docente los solicita.
 
 | Indicador | Antes | Después |
 |---|---:|---:|
@@ -38,18 +11,45 @@ Los resultados y puntuaciones deben completarse únicamente después de realizar
 | Buenas prácticas | 100 | 100 |
 | SEO | 100 | 100 |
 
-Resultados registrados a partir de las mediciones realizadas por el equipo.
+**Interpretación:** el rendimiento reportado aumentó 24 puntos; los otros indicadores se mantuvieron. La segunda medición mostró además una advertencia relacionada con IndexedDB, por lo que conviene repetirla en una ventana de incógnito y guardar el reporte final.
 
-### WAVE
-- AIM Score final reportado: 8.2/10.
-- No se reportaron errores generales.
-- Persistieron observaciones de contraste y alertas pendientes de revisión.
+## 2. Cambios de rendimiento aplicados
 
-### Responsive
-Se comprobó el sitio en 320 px, 768 px y 1024 px.
-No se observó desbordamiento horizontal.
+- Se sustituyó la carga de Tailwind desde CDN por Tailwind CSS 3.4.17 compilado localmente.
+- Se usan imágenes WebP con variantes de tamaño 480 y 960 px.
+- Se ajustaron atributos de imágenes responsivas (`srcset`/`sizes`) en recursos revisados.
+- El proyecto conserva `npm run build:css` para regenerar el CSS compilado.
 
-### Pendientes
-- Revisar los contrastes restantes.
-- Adjuntar capturas de las auditorías.
-- Completar pruebas en un segundo navegador.
+**Pendiente de evidencia:** guardar los reportes Lighthouse reales antes y después. Confirmar `loading="lazy"` en imágenes no críticas y que las imágenes principales no se carguen de forma diferida si son críticas para el primer render.
+
+## 3. Auditoría de accesibilidad WAVE
+
+Resultados comunicados por el equipo:
+
+- AIM Score inicial: 4/10.
+- AIM Score posterior: 8.2/10.
+- Errores generales posteriores: 0 reportados.
+- Persistieron errores de contraste: el recuento final comunicado fue de 3 o 4; **revisar WAVE nuevamente para registrar el número exacto**.
+- También se reportaron alertas, características, estructura y elementos ARIA que requieren revisión contextual.
+
+Se incorporó un indicador `:focus-visible` y una regla `prefers-reduced-motion` en `assets/css/styles.css`.
+
+**Estado:** mejora documentada, pero la auditoría no debe declararse totalmente corregida mientras persistan observaciones de contraste. Revisar los colores y repetir WAVE o axe antes de marcar R15 como completado.
+
+## 4. SEO
+
+- Las siete páginas cuentan con título, descripción y un único `h1`, comprobado por pruebas automatizadas.
+- `sitemap.xml` contiene las siete URL de GitHub Pages.
+- `robots.txt` identifica el sitemap publicado.
+- Sitio: https://diegood2004.github.io/alpaka-wasi-proyecto-final/
+
+## 5. Pruebas cruzadas
+
+| Comprobación | Estado |
+|---|---|
+| Google Chrome | Páginas y resoluciones 320, 768 y 1024 px reportadas como comprobadas. |
+| Edge o Firefox | Pendiente de prueba y captura. |
+| Teclado en menú, acordeón, carrusel y lightbox | Pendiente de prueba completa. |
+| Contraste WCAG AA | Pendiente de resolver observaciones restantes. |
+
+No marcar como completada una auditoría hasta adjuntar su evidencia y volver a revisar los errores.

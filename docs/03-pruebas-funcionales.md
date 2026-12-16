@@ -1,27 +1,43 @@
 # Matriz de pruebas funcionales — Alpaka Wasi
 
-> Completar la columna «Resultado observado» al ejecutar el sitio en Live Server. No registrar como aprobado un caso que no se haya probado.
+**Criterio de registro:** solo se marca como aprobado lo que el equipo ya comprobó en el navegador o mediante las pruebas automatizadas. Los casos no confirmados quedan pendientes para no declarar resultados ficticios.
 
-| ID | Módulo | Prueba | Resultado esperado | Resultado observado |
+| ID | Módulo | Prueba | Resultado esperado | Estado / evidencia disponible |
 |---|---|---|---|---|
-| PF-01 | Navegación | Abrir cada enlace del menú en escritorio | Lleva a la página correcta | Pendiente |
-| PF-02 | Menú móvil | Abrir/cerrar con botón y seleccionar enlace | El menú cambia `aria-expanded` y se cierra al navegar | Pendiente |
-| PF-03 | Catálogo | Cargar catálogo por `fetch` | Aparecen 12 productos | Pendiente |
-| PF-04 | Filtro | Elegir cada categoría | Muestra solo productos de esa categoría | Pendiente |
-| PF-05 | Filtro | Elegir cada color | Muestra solo productos del color elegido | Pendiente |
-| PF-06 | Búsqueda | Buscar «chalina» | Coincidencias visibles | Pendiente |
-| PF-07 | Ordenamiento | Seleccionar precio ascendente/descendente | Orden correcto por precio | Pendiente |
-| PF-08 | Favoritos | Marcar y desmarcar productos | Estado y contador se actualizan | Pendiente |
-| PF-09 | Persistencia | Recargar catálogo después de guardar favorito | Favorito permanece en el mismo navegador | Pendiente |
-| PF-10 | Favoritos | Vaciar lista | Lista queda vacía y contador queda en cero | Pendiente |
-| PF-11 | Tallas | Probar 84, 96, 104 y 112 cm | Sugiere S, M, L y XL respectivamente | Pendiente |
-| PF-12 | Tallas | Probar 80 y 120 cm | Informa que está fuera de rangos de muestra | Pendiente |
-| PF-13 | Galería | Abrir imagen, cerrar con Escape | Lightbox abre y se cierra | Pendiente |
-| PF-14 | FAQ | Abrir dos preguntas consecutivas | Se mantiene una respuesta abierta a la vez | Pendiente |
-| PF-15 | Testimonios | Usar anterior, siguiente y puntos | Cambia la tarjeta activa | Pendiente |
-| PF-16 | Contacto | Enviar formulario vacío | Navegador indica campos obligatorios | Pendiente |
-| PF-17 | Contacto | Enviar datos ficticios válidos | Mensaje de demostración; no transmite datos | Pendiente |
-| PF-18 | Responsive | Revisar 320, 768 y 1024 px | Sin desbordamiento horizontal ni contenido cortado | Pendiente |
+| PF-01 | Navegación | Recorrer los enlaces de las siete páginas | Cada enlace abre la página correcta | **Aprobado** — recorrido de las siete páginas en Chrome, reportado por el equipo. |
+| PF-02 | Menú móvil | Abrir/cerrar el menú y navegar | El menú cambia `aria-expanded` y se cierra al navegar | Pendiente de prueba específica. |
+| PF-03 | Catálogo | Cargar catálogo por `fetch` | Aparecen 12 productos | **Aprobado** — se verificaron 12 productos en el catálogo. |
+| PF-04 | Filtro | Filtrar por categoría | Muestra solo productos de la categoría elegida | **Aprobado** — filtro comprobado por el equipo. |
+| PF-05 | Filtro | Filtrar por color | Muestra solo productos del color elegido | **Aprobado** — filtro comprobado por el equipo. |
+| PF-06 | Búsqueda | Buscar un producto, por ejemplo «chalina» | Se muestran coincidencias | **Aprobado** — búsqueda comprobada por el equipo. |
+| PF-07 | Ordenamiento | Ordenar por precio ascendente y descendente | El orden coincide con los precios | Pendiente de prueba específica. |
+| PF-08 | Favoritos | Marcar y desmarcar productos | Estado y contador se actualizan | **Aprobado** — agregar y quitar favoritos comprobado. |
+| PF-09 | Persistencia | Recargar después de guardar un favorito | El favorito permanece en el mismo navegador | **Aprobado** — persistencia comprobada. |
+| PF-10 | Favoritos | Vaciar la lista | Lista vacía y contador en cero | **Aprobado** — vaciado de lista comprobado. |
+| PF-11 | Tallas | Probar límites y rangos de S, M, L y XL | Sugiere la talla del rango correspondiente | **Aprobado en pruebas automatizadas** — casos de rangos ejecutados por `npm test`; demostrar también en navegador. |
+| PF-12 | Tallas | Probar medidas no válidas o fuera de rango | Rechaza entradas inválidas e informa fuera de rango | **Aprobado en pruebas automatizadas** — validaciones ejecutadas por `npm test`. |
+| PF-13 | Galería | Abrir imagen y cerrar con Escape | Lightbox abre y se cierra | Pendiente de prueba específica. |
+| PF-14 | FAQ | Abrir preguntas consecutivas | Acordeón muestra el comportamiento definido | Pendiente de prueba específica. |
+| PF-15 | Testimonios | Usar anterior, siguiente y controles | Cambia el testimonio activo | Pendiente de prueba específica. |
+| PF-16 | Contacto | Enviar formulario vacío | El navegador señala campos obligatorios | Pendiente de prueba específica. |
+| PF-17 | Contacto | Enviar datos ficticios válidos | Muestra confirmación simulada sin transmitir datos | Pendiente de prueba específica. |
+| PF-18 | Responsive | Revisar 320, 768 y 1024 px | Sin desbordamiento horizontal | **Aprobado** — tres anchos comprobados en Chrome, reportado por el equipo. |
 
-## Evidencia a adjuntar
-Guardar capturas de los casos relevantes y anotar navegador, resolución, fecha y resultado.
+## Pruebas automatizadas
+
+Ejecución reportada desde la raíz del proyecto:
+
+- `npm run build:css`: compilación correcta.
+- `npm run check`: sin errores de sintaxis JavaScript.
+- `npm test`: 10 pruebas aprobadas, 0 fallidas.
+
+Las pruebas automatizadas cubren la estructura de las siete páginas, metadatos básicos, atributos `alt`, catálogo JSON, sitemap, carga local de Tailwind y lógica de la guía de tallas. No sustituyen las pruebas manuales de PF-02, PF-07 y PF-13 a PF-17.
+
+## Datos para completar la ficha de pruebas cruzadas
+
+| Navegador | Resoluciones | Estado |
+|---|---|---|
+| Google Chrome | 320, 768 y 1024 px | Comprobado por el equipo. |
+| Microsoft Edge o Firefox | 320, 768 y 1024 px | **Pendiente** — ejecutar al menos una segunda prueba de navegador. |
+
+Registrar fecha, navegador, resolución y capturas reales antes de marcar los casos pendientes como aprobados.

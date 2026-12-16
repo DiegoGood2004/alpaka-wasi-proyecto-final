@@ -1,25 +1,30 @@
-# Créditos, transparencia y bitácora de IA
+# Créditos, transparencia y bitácora de IA — Alpaka Wasi
 
 ## Naturaleza del proyecto
-Alpaka Wasi, sus precios, productos, personas y testimonios son ficticios y se utilizan con fines académicos. Los testimonios deben aparecer rotulados como «testimonio de ejemplo (ficticio)».
 
-## Recursos visuales
-La carpeta `assets/img/src/` contiene archivos SVG de origen incluidos en el proyecto; las imágenes WebP de `assets/img/` son versiones preparadas para su uso en el sitio. Antes de la entrega, el equipo debe confirmar el origen exacto de cada recurso visual, conservar la licencia o atribución correspondiente y completar esta tabla:
-
-| Archivo o conjunto | Origen / autor | Licencia o permiso | Atribución en informe |
-|---|---|---|---|
-| Ilustraciones SVG propias del proyecto | Completar por el equipo | Confirmar autoría | Pendiente |
-| Imágenes WebP derivadas de SVG | Adaptación local de los SVG | Heredan la condición del original | Pendiente |
-| Fuentes Cormorant Garamond y Nunito | Google Fonts | Revisar licencia de cada familia | Pendiente |
+Alpaka Wasi es una empresa ficticia de prendas de alpaca ubicada en Puno. Los productos, precios, personajes y testimonios son recursos académicos ficticios. Los testimonios deben permanecer rotulados como «testimonio de ejemplo (ficticio)».
 
 ## Declaración de uso de IA
-Se utilizó un asistente de IA como apoyo para proponer estructura, revisar fragmentos, generar documentación y sugerir mejoras. El equipo debe revisar, probar, comprender y adaptar todo el código antes de entregarlo. La responsabilidad del resultado final corresponde a los integrantes.
 
-## Bitácora
-| Fecha | Herramienta / prompt | Resultado propuesto | Verificación humana / corrección |
-|---|---|---|---|
-| Completar | Asistente IA: propuesta de sitemap y estructura para Alpaka Wasi | Borrador de navegación y organización | Revisar contra la ficha del Proyecto 6 |
-| Completar | Asistente IA: revisión de catálogo y favoritos | Sugerencias de filtros, persistencia y validación | Ejecutar pruebas PF-03 a PF-12 |
-| Completar | Asistente IA: apoyo en documentación | Borradores de README y listas de comprobación | Adaptar a evidencias reales |
+Durante el desarrollo se utilizó un asistente de IA como apoyo para planificar la estructura, proponer y revisar fragmentos de HTML/CSS/JavaScript, resolver problemas de configuración, mejorar la documentación y organizar las pruebas. El equipo revisó los cambios, ejecutó la compilación y las pruebas automatizadas y comprobó las funciones principales en el navegador. La responsabilidad del código y de la entrega corresponde al estudiante/equipo.
 
-No se deben declarar pruebas, licencias ni auditorías como completadas si no se han verificado.
+Los prompts de la siguiente tabla son **resúmenes del trabajo realizado**, no transcripciones literales completas. Si el docente exige prompts textuales, deben recuperarse del historial original.
+
+## Bitácora de IA
+
+| N.° | Prompt o tarea (resumen) | Resultado propuesto por IA | Verificación humana / corrección |
+|---:|---|---|---|
+| 1 | Planificar un sitio de siete páginas para Alpaka Wasi conforme a la ficha del Proyecto 6. | Estructura de navegación, secciones, identidad visual y contenido. | Se contrastó la estructura con la ficha asignada: siete páginas, negocio ficticio en Puno y paleta indicada. |
+| 2 | Apoyar la implementación de HTML semántico, Tailwind CSS y diseño responsivo. | Fragmentos de interfaz, estilos y organización de recursos. | Se recorrieron las siete páginas en Chrome y se revisaron 320, 768 y 1024 px. Las pruebas de proyecto verifican títulos, descripciones, H1 y `alt`. |
+| 3 | Implementar catálogo desde JSON, filtros, favoritos persistentes y guía de tallas. | Lógica de carga, filtros, almacenamiento local y recomendación de talla. | Se probaron 12 productos, filtros, búsqueda, favoritos y persistencia. `npm test` aprobó los casos automatizados de talla. |
+| 4 | Diagnosticar errores de compilación, Git/GitHub, SEO, rendimiento y documentación. | Pasos de corrección, comandos y textos de documentación. | Se ejecutaron `npm run build:css`, `npm run check` y `npm test` (10/10). Se publicaron el repositorio y GitHub Pages. Las observaciones de contraste y pruebas cruzadas siguen pendientes. |
+
+## Créditos de recursos visuales y tipográficos
+
+| Recurso | Procedencia conocida | Acción antes de la entrega |
+|---|---|---|
+| Archivos SVG de `assets/img/src/` | Archivos fuente locales incluidos en el proyecto. | Confirmar si fueron dibujados por el equipo o generados con IA y declarar la procedencia exacta. No atribuir autoría no comprobada. |
+| Imágenes WebP de `assets/img/` | Versiones WebP locales preparadas a partir de recursos del proyecto. | Verificar su correspondencia con los SVG de origen. |
+| Cormorant Garamond y Nunito | Google Fonts. | Incluir la atribución/licencia de cada familia según la ficha oficial de Google Fonts. |
+
+**Pendiente crítico:** confirmar el origen y la licencia de cada imagen y registrar los créditos en el informe. La guía del curso exige citar fuente y licencia de las imágenes en el informe y en una sección de créditos. No declarar que todos los recursos son propios si no se puede comprobar.
