@@ -1,0 +1,20 @@
+{
+  "name": "alpaka-wasi-proyecto-final",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Proyecto académico de Desarrollo Web I: Alpaka Wasi",
+  
+"scripts": {
+  "check": "node --check assets/js/main.js && node --check assets/js/tallas.js && node --check assets/js/catalogo.js",
+  "test": "node --test tests/*.test.js",
+  "build:css": "tailwindcss -c ./tailwind.config.js -i ./assets/css/tailwind-input.css -o ./assets/css/tailwind.css --minify",
+  "watch:css": "tailwindcss -c ./tailwind.config.js -i ./assets/css/tailwind-input.css -o ./assets/css/tailwind.css --watch"
+
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

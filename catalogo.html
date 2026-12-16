@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7A1F3D">
+  <title>Catálogo | Alpaka Wasi</title>
+  <meta name="description" content="Explora 12 prendas de Alpaka Wasi: chompas, chalinas, ponchos, accesorios y tejidos para el hogar.">
+  <meta name="keywords" content="prendas de alpaca, chompas de alpaca Puno, chalinas, ponchos">
+  <meta name="author" content="Proyecto académico Desarrollo Web I">
+  <link rel="icon" href="assets/img/src/hero-alpaka.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<link rel="stylesheet" href="assets/css/tailwind.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="announcement"><span>Hecho a mano en Puno</span><span class="announcement-dot">✦</span><span>Abrigo andino con diseño actual</span></div>
+  <div class="nav-wrap container-wide flex items-center justify-between gap-4">
+    <a class="brand" href="index.html" aria-label="Alpaka Wasi, inicio"><span class="brand-mark">AW</span><span class="brand-name">alpaka <b>wasi</b><small>TEJIDOS DEL ALTIPLANO</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú"><span></span><span></span></button>
+    <nav id="primary-nav" class="primary-nav flex items-center gap-3" aria-label="Navegación principal"><a class="nav-link " href="index.html" >Inicio</a><a class="nav-link " href="nosotros.html" >Nosotros</a><a class="nav-link is-active" href="catalogo.html" aria-current=page>Catálogo</a><a class="nav-link " href="galeria.html" >Galería</a><a class="nav-link " href="testimonios.html" >Testimonios</a><a class="nav-link " href="faq.html" >Preguntas frecuentes</a><a class="nav-link " href="contacto.html" >Contacto</a></nav>
+    <a class="nav-cta" href="catalogo.html">Ver colección <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero page-hero-soft page-hero-compact"><div class="container-wide page-hero-grid"><div><span class="eyebrow">01 · Catálogo</span><h1>Texturas para<br><em>cada momento.</em></h1><p>Explora nuestra colección de chompas, chalinas, accesorios y tejidos para el hogar.</p></div><div class="page-hero-image page-hero-image-small"><img src="assets/img/coleccion-andina-960.webp" srcset="assets/img/coleccion-andina-480.webp 480w, assets/img/coleccion-andina-960.webp 960w" sizes="(max-width: 800px) 90vw, 38vw" alt="Ilustración de poncho de inspiración andina" fetchpriority="high"></div></div></section>
+<section class="section container-wide catalog-section">
+ <div class="catalog-intro"><div><span class="eyebrow">La colección completa</span><h2>Encuentra tu <em>favorita.</em></h2></div><p>12 piezas de ejemplo con precios referenciales para el proyecto académico.</p></div>
+ <div class="filter-panel grid gap-4" role="group" aria-label="Filtros del catálogo"><label>Buscar prenda<input type="search" id="search-products" placeholder="Ej. chalina, chompa…"></label><label>Categoría<select id="filter-category"><option value="">Todas las categorías</option><option>Chompas y cardigans</option><option>Chalinas y ponchos</option><option>Accesorios</option><option>Hogar</option></select></label><label>Color<select id="filter-color"><option value="">Todos los colores</option><option>Vino</option><option>Azul lago</option><option>Verde salvia</option><option>Natural</option></select></label><button class="button button-quiet" type="button" id="clear-filters">Limpiar filtros</button></div>
+ <div class="catalog-status">
+   <p id="product-count" aria-live="polite">Cargando colección…</p>
+   <div class="catalog-actions">
+    <label class="sort-control" for="sort-products">Ordenar
+     <select id="sort-products" aria-label="Ordenar productos"><option value="featured">Recomendados</option><option value="price-asc">Precio: menor a mayor</option><option value="price-desc">Precio: mayor a menor</option><option value="name-asc">Nombre: A–Z</option></select>
+    </label>
+    <button class="favorites-filter" id="toggle-favorites" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> Ver favoritos <span class="favorite-count" id="favorite-count">0</span></button>
+    <button class="button button-quiet clear-favorites" id="clear-favorites" type="button">Vaciar favoritos</button>
+   </div>
+  </div>
+ <div id="product-grid" class="product-grid grid gap-6" aria-live="polite"></div><p id="catalog-message" class="catalog-message" role="status"></p>
+</section>
+<section class="section size-guide-section"><div class="container-wide size-guide-grid"><div><span class="eyebrow eyebrow-gold">Encuentra tu medida</span><h2>Tu talla, con<br><em>más confianza.</em></h2><p>Ingresa tu contorno de pecho en centímetros para obtener una sugerencia orientativa.</p><div class="size-note">Las medidas que aparecen aquí son rangos de demostración para el proyecto académico. Deben validarse con una tabla real antes de usar la tienda comercialmente.</div></div><div class="size-tool"><div class="size-tool-heading"><span class="tool-icon">↔</span><div><h3>Guía de tallas</h3><p>Medida de contorno de pecho</p></div></div><form id="size-form"><label for="chest-measure">Contorno de pecho (cm)</label><div class="measure-row"><input id="chest-measure" name="chest" type="number" min="50" max="160" step="1" placeholder="Ej. 96" required><span>cm</span><button class="button button-wine inline-flex items-center justify-center gap-2" type="submit">Calcular talla <span>→</span></button></div></form><div class="size-result" id="size-result" role="status" aria-live="polite"><span class="result-icon">✳</span><p>Tu sugerencia aparecerá aquí.</p></div><div class="size-table-wrap"><table class="size-table"><caption>Tabla referencial del proyecto</caption><thead><tr><th>Talla</th><th>Contorno de pecho</th></tr></thead><tbody><tr><td>S</td><td>84–92 cm</td></tr><tr><td>M</td><td>93–100 cm</td></tr><tr><td>L</td><td>101–108 cm</td></tr><tr><td>XL</td><td>109–116 cm</td></tr></tbody></table></div></div></div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="container-wide footer-grid">
+    <div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-mark">AW</span><span class="brand-name">alpaka <b>wasi</b><small>TEJIDOS DEL ALTIPLANO</small></span></a><p>Prendas de alpaca con inspiración andina, creadas para acompañar tus días.</p></div>
+    <div><h2>Explora</h2><a href="nosotros.html">Nuestra historia</a><a href="catalogo.html">Colección</a><a href="galeria.html">Galería</a></div>
+    <div><h2>Atención</h2><a href="faq.html">Preguntas frecuentes</a><a href="contacto.html">Contacto</a><span class="footer-muted">Puno · Perú</span></div>
+    <div class="footer-note"><span class="eyebrow eyebrow-light">Hecho con calma</span><p>La belleza está en el detalle, en la fibra y en las manos que tejen.</p><span class="footer-sun">✳</span></div>
+  </div>
+  <div class="container-wide footer-bottom"><span>© <span data-year>2026</span> Alpaka Wasi · Proyecto académico ficticio</span><span>Diseño responsivo · HTML · Tailwind CSS · JavaScript</span></div>
+</footer>
+<script src="assets/js/main.js" defer></script><script src="assets/js/tallas.js" defer></script><script src="assets/js/catalogo.js" defer></script>
+</body>
+</html>

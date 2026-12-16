@@ -1,0 +1,1 @@
+Todas las ilustraciones vectoriales de este directorio fueron creadas para la maqueta académica Alpaka Wasi. Los archivos SVG editables están en src/ y las variantes WebP se generan desde ellos en 480 px y 960 px de ancho. No son fotografías reales.

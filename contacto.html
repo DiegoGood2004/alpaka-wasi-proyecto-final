@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7A1F3D">
+  <title>Contacto | Alpaka Wasi</title>
+  <meta name="description" content="Contacta con Alpaka Wasi en Puno. Formulario de demostración para consultas sobre prendas, tallas y envíos.">
+  <meta name="keywords" content="prendas de alpaca, chompas de alpaca Puno, chalinas, ponchos">
+  <meta name="author" content="Proyecto académico Desarrollo Web I">
+  <link rel="icon" href="assets/img/src/hero-alpaka.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<link rel="stylesheet" href="assets/css/tailwind.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="announcement"><span>Hecho a mano en Puno</span><span class="announcement-dot">✦</span><span>Abrigo andino con diseño actual</span></div>
+  <div class="nav-wrap container-wide flex items-center justify-between gap-4">
+    <a class="brand" href="index.html" aria-label="Alpaka Wasi, inicio"><span class="brand-mark">AW</span><span class="brand-name">alpaka <b>wasi</b><small>TEJIDOS DEL ALTIPLANO</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú"><span></span><span></span></button>
+    <nav id="primary-nav" class="primary-nav flex items-center gap-3" aria-label="Navegación principal"><a class="nav-link " href="index.html" >Inicio</a><a class="nav-link " href="nosotros.html" >Nosotros</a><a class="nav-link " href="catalogo.html" >Catálogo</a><a class="nav-link " href="galeria.html" >Galería</a><a class="nav-link " href="testimonios.html" >Testimonios</a><a class="nav-link " href="faq.html" >Preguntas frecuentes</a><a class="nav-link is-active" href="contacto.html" aria-current=page>Contacto</a></nav>
+    <a class="nav-cta" href="catalogo.html">Ver colección <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero page-hero-wine page-hero-compact"><div class="container-wide page-hero-grid"><div><span class="eyebrow eyebrow-gold">Contacto · Puno, Perú</span><h1>Hablemos de<br><em>lo que abriga.</em></h1><p>Cuéntanos qué prenda te interesa, qué talla buscas o qué información necesitas.</p></div><div class="page-hero-image page-hero-image-small"><img src="assets/img/poncho-tejido-960.webp" srcset="assets/img/poncho-tejido-480.webp 480w, assets/img/poncho-tejido-960.webp 960w" sizes="(max-width: 800px) 90vw, 38vw" alt="Ilustración de poncho tejido en azul lago" fetchpriority="high"></div></div></section>
+<section class="section container-wide contact-layout"><div class="contact-details"><span class="eyebrow">01 · Estamos para ayudarte</span><h2>Una consulta<br>puede ser el <em>inicio.</em></h2><p>Completa el formulario con información ficticia para probar la validación. Esta demostración no envía ni almacena datos personales.</p><div class="contact-card"><span class="contact-icon">⌖</span><div><small>UBICACIÓN DEL PROYECTO</small><strong>Puno, Perú</strong><span>Tienda ficticia de referencia académica.</span></div></div><div class="contact-card"><span class="contact-icon">✉</span><div><small>CONSULTAS</small><strong>Formulario de contacto</strong><span>La respuesta se simula en esta versión de demostración.</span></div></div><div class="whatsapp-box"><span class="whatsapp-mark">◉</span><div><strong>Atención por WhatsApp</strong><p id="whatsapp-status">Canal pendiente de configurar con el número autorizado del proyecto.</p><a id="whatsapp-link" class="text-link" href="#contact-form" hidden>Escribir por WhatsApp <span>↗</span></a></div></div></div>
+<div class="contact-form-card"><div class="form-heading"><span class="eyebrow">02 · Escríbenos</span><h2>Cuéntanos qué <em>buscas.</em></h2><p>Los campos marcados con * son obligatorios.</p></div><form id="contact-form">
+ <div class="form-grid"><label>Nombre completo *<input name="name" type="text" autocomplete="name" required minlength="3" maxlength="80" placeholder="Ej. Andrea Flores"><span class="field-error" data-error="name"></span></label>
+ <label>Correo electrónico *<input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="correo@ejemplo.com"><span class="field-error" data-error="email"></span></label>
+ <label>Celular *<input name="phone" type="tel" autocomplete="tel" required pattern="(?:9[0-9]{8}|\+[1-9][0-9]{7,14})" placeholder="987654321 o +51987654321"><span class="field-help">9 dígitos que empiezan con 9 o número internacional con +.</span><span class="field-error" data-error="phone"></span></label>
+ <label>País / ciudad de envío *<input name="location" type="text" autocomplete="country-name" required maxlength="90" placeholder="Ej. Lima, Perú"><span class="field-error" data-error="location"></span></label>
+ <label>Producto de interés *<select name="product" required><option value="">Selecciona una prenda</option><option>Chompa cuello alto de alpaca</option><option>Cardigan trenzado</option><option>Chompa unisex diseño andino</option><option>Chalina doble faz</option><option>Poncho tejido</option><option>Bufanda lisa</option><option>Gorro con orejeras</option><option>Guantes sin dedos</option><option>Medias de alpaca</option><option>Manta de sofá</option><option>Cojín tejido</option><option>Camino de mesa</option><option>Otra consulta</option></select><span class="field-error" data-error="product"></span></label>
+ <label>Talla *<select name="size" required><option value="">Selecciona una talla</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>No aplica / Consulta</option></select><span class="field-error" data-error="size"></span></label>
+ <label class="form-full">Mensaje<textarea name="message" rows="4" maxlength="600" placeholder="Escribe tu consulta (opcional)"></textarea><span class="field-error" data-error="message"></span></label></div>
+ <label class="privacy-check"><input type="checkbox" name="demo-confirm" required><span>Entiendo que este formulario es una demostración académica y no debo ingresar datos personales reales.</span></label><span class="field-error" data-error="demo-confirm"></span>
+ <button class="button button-wine form-submit" type="submit">Enviar consulta de prueba <span>→</span></button><p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+</form></div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="container-wide footer-grid">
+    <div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-mark">AW</span><span class="brand-name">alpaka <b>wasi</b><small>TEJIDOS DEL ALTIPLANO</small></span></a><p>Prendas de alpaca con inspiración andina, creadas para acompañar tus días.</p></div>
+    <div><h2>Explora</h2><a href="nosotros.html">Nuestra historia</a><a href="catalogo.html">Colección</a><a href="galeria.html">Galería</a></div>
+    <div><h2>Atención</h2><a href="faq.html">Preguntas frecuentes</a><a href="contacto.html">Contacto</a><span class="footer-muted">Puno · Perú</span></div>
+    <div class="footer-note"><span class="eyebrow eyebrow-light">Hecho con calma</span><p>La belleza está en el detalle, en la fibra y en las manos que tejen.</p><span class="footer-sun">✳</span></div>
+  </div>
+  <div class="container-wide footer-bottom"><span>© <span data-year>2026</span> Alpaka Wasi · Proyecto académico ficticio</span><span>Diseño responsivo · HTML · Tailwind CSS · JavaScript</span></div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+[
+  {
+    "id": "chompa-cuello-alto",
+    "name": "Chompa cuello alto de alpaca",
+    "category": "Chompas y cardigans",
+    "color": "Vino",
+    "colorHex": "#7A1F3D",
+    "price": 280,
+    "image": "chompa-cuello-alto",
+    "description": "Tejido cálido de silueta clásica para días frescos.",
+    "featured": true
+  },
+  {
+    "id": "cardigan-trenzado",
+    "name": "Cardigan trenzado",
+    "category": "Chompas y cardigans",
+    "color": "Verde salvia",
+    "colorHex": "#8A9A86",
+    "price": 320,
+    "image": "cardigan-trenzado",
+    "description": "Diseño de punto con textura trenzada y caída suave.",
+    "featured": true
+  },
+  {
+    "id": "chompa-andina",
+    "name": "Chompa unisex diseño andino",
+    "category": "Chompas y cardigans",
+    "color": "Azul lago",
+    "colorHex": "#1D5E73",
+    "price": 260,
+    "image": "chompa-andina",
+    "description": "Una pieza contemporánea inspirada en geometrías andinas.",
+    "featured": true
+  },
+  {
+    "id": "chalina-doble-faz",
+    "name": "Chalina doble faz",
+    "category": "Chalinas y ponchos",
+    "color": "Vino",
+    "colorHex": "#7A1F3D",
+    "price": 120,
+    "image": "chalina-doble-faz",
+    "description": "Dos tonos para combinar con distintas prendas."
+  },
+  {
+    "id": "poncho-tejido",
+    "name": "Poncho tejido",
+    "category": "Chalinas y ponchos",
+    "color": "Azul lago",
+    "colorHex": "#1D5E73",
+    "price": 340,
+    "image": "poncho-tejido",
+    "description": "Prenda amplia con detalles geométricos decorativos."
+  },
+  {
+    "id": "bufanda-lisa",
+    "name": "Bufanda lisa",
+    "category": "Chalinas y ponchos",
+    "color": "Natural",
+    "colorHex": "#C7B49E",
+    "price": 85,
+    "image": "bufanda-lisa",
+    "description": "Accesorio esencial en tono natural."
+  },
+  {
+    "id": "gorro-orejeras",
+    "name": "Gorro con orejeras",
+    "category": "Accesorios",
+    "color": "Vino",
+    "colorHex": "#7A1F3D",
+    "price": 70,
+    "image": "gorro-orejeras",
+    "description": "Punto acogedor con cobertura para las orejas."
+  },
+  {
+    "id": "guantes",
+    "name": "Guantes sin dedos",
+    "category": "Accesorios",
+    "color": "Azul lago",
+    "colorHex": "#1D5E73",
+    "price": 55,
+    "image": "guantes",
+    "description": "Prácticos para mantener las manos abrigadas."
+  },
+  {
+    "id": "medias-alpaca",
+    "name": "Medias de alpaca",
+    "category": "Accesorios",
+    "color": "Verde salvia",
+    "colorHex": "#8A9A86",
+    "price": 38,
+    "image": "medias-alpaca",
+    "description": "Comodidad de punto para el uso cotidiano."
+  },
+  {
+    "id": "manta-sofa",
+    "name": "Manta de sofá",
+    "category": "Hogar",
+    "color": "Vino",
+    "colorHex": "#7A1F3D",
+    "price": 260,
+    "image": "manta-sofa",
+    "description": "Textura decorativa para acompañar espacios de descanso."
+  },
+  {
+    "id": "cojin-tejido",
+    "name": "Cojín tejido",
+    "category": "Hogar",
+    "color": "Azul lago",
+    "colorHex": "#1D5E73",
+    "price": 90,
+    "image": "cojin-tejido",
+    "description": "Detalle artesanal para sala o dormitorio."
+  },
+  {
+    "id": "camino-mesa",
+    "name": "Camino de mesa",
+    "category": "Hogar",
+    "color": "Natural",
+    "colorHex": "#C7B49E",
+    "price": 110,
+    "image": "camino-mesa",
+    "description": "Tejido decorativo para vestir la mesa."
+  }
+]
