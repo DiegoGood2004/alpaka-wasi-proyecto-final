@@ -27,3 +27,29 @@
 - [ ] Registrar fecha, navegador, resolución, resultado y observaciones.
 
 Los resultados y puntuaciones deben completarse únicamente después de realizar las pruebas.
+## Resultados obtenidos en el proyecto
+
+### Lighthouse móvil
+
+| Indicador | Antes | Después |
+|---|---:|---:|
+| Rendimiento | 72 | 96 |
+| Accesibilidad | 95 | 95 |
+| Buenas prácticas | 100 | 100 |
+| SEO | 100 | 100 |
+
+Resultados registrados a partir de las mediciones realizadas por el equipo.
+
+### WAVE
+- AIM Score final reportado: 8.2/10.
+- No se reportaron errores generales.
+- Persistieron observaciones de contraste y alertas pendientes de revisión.
+
+### Responsive
+Se comprobó el sitio en 320 px, 768 px y 1024 px.
+No se observó desbordamiento horizontal.
+
+### Pendientes
+- Revisar los contrastes restantes.
+- Adjuntar capturas de las auditorías.
+- Completar pruebas en un segundo navegador.
