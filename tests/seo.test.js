@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = process.cwd();
-const base = 'https://diegood2004.github.io/alpaka-wasi-proyecto-final/';
+const base = 'https://diegogood2004.github.io/alpaka-wasi-proyecto-final/';
 
 test('sitemap contiene las siete URLs públicas', () => {
   const xml = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');

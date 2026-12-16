@@ -41,8 +41,23 @@ test('JSON contiene 12 productos en cuatro categorías', () => {
 });
 
 test('sitemap referencia las siete páginas', () => {
-  const xml = fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
-  for (const page of pages) assert.ok(xml.includes(page), `sitemap.xml no incluye ${page}`);
+  const xml = fs.readFileSync(
+    path.join(root, 'sitemap.xml'), 'utf8'
+  );
+
+  const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map(match => match[1]);
+
+  assert.equal(urls.length, 7);
+
+  assert.ok(urls[0].endsWith('/'));
+
+  for (const page of pages.slice(1)) {
+    assert.ok(
+      urls.some(url => url.endsWith(`/${page}`)),
+      `sitemap.xml no incluye ${page}`
+    );
+  }
 });
 
 
