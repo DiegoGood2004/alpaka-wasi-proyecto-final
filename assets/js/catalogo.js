@@ -68,7 +68,7 @@
     img.alt = `Ilustración de ${product.name.toLowerCase()}`;
     img.loading = 'lazy';
     img.width = 480;
-    img.height = 600;
+    img.height = 564;
     imageWrap.append(img);
 
     const favoriteButton = create('button', 'favorite-button');

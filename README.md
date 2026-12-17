@@ -1,103 +1,210 @@
-# Alpaka Wasi · Proyecto Final de Desarrollo Web I
+﻿# Alpaka Wasi — Proyecto Final de Desarrollo Web I
 
-Tienda web académica ficticia de prendas de alpaca, ambientada en Puno, Perú.
+**Rediseño visual: Andean Premium**
 
-## Tecnologías
+Tienda web académica ficticia de prendas y accesorios inspirados en la fibra de alpaca, ambientada en Puno, Perú.
+
+## 1. Tecnologías utilizadas
+
 - HTML5 semántico.
-- CSS3 con Flexbox, Grid, variables y media queries.
-- Tailwind CSS 3.4.17 compilado localmente mediante CLI.
-- JavaScript para DOM, validaciones, componentes y almacenamiento local.
-- JSON leído con `fetch()` para el catálogo.
+- CSS3, Flexbox, Grid, variables y media queries.
+- Tailwind CSS 3.4.17, compilado localmente mediante CLI.
+- JavaScript para interacciones, validaciones y manipulación del DOM.
+- JSON para los datos del catálogo.
+- Node.js y npm para las herramientas de desarrollo y pruebas.
+- Formato WebP para las imágenes optimizadas.
 
-## Requisitos
-- Node.js 18 o superior (solo para ejecutar las pruebas unitarias incluidas).
-- Visual Studio Code y Live Server (recomendado para servir los archivos).
-- Conexión a Internet para cargar Google Fonts.
+## 2. Requisitos
 
-## Ejecutar el sitio
-1. Descomprimir la carpeta `alpaka-wasi`.
-2. Abrir esa carpeta en Visual Studio Code.
-3. Iniciar `index.html` con Live Server.
-4. Navegar por las siete páginas desde el menú.
+- Node.js 18 o superior.
+- npm.
+- Visual Studio Code.
+- Extensión Live Server recomendada.
 
-No abrir el catálogo directamente como `file://`: el navegador puede bloquear `fetch('data/productos.json')`. Utilizar un servidor local.
-
-## Páginas
-1. `index.html` — Inicio.
-2. `nosotros.html` — Empresa y proceso.
-3. `catalogo.html` — Catálogo dinámico, filtros, ordenamiento, favoritos y guía de tallas.
-4. `galeria.html` — Ocho imágenes y lightbox.
-5. `testimonios.html` — Carrusel de testimonios ficticios.
-6. `faq.html` — Acordeón con seis preguntas.
-7. `contacto.html` — Formulario de demostración.
-
-## Funcionalidades principales
-- Catálogo de 12 productos desde `data/productos.json` usando `fetch()`.
-- Filtros por categoría y color, búsqueda y ordenamiento.
-- Favoritos persistentes mediante `localStorage`, con eliminación individual y vaciado total.
-- Guía de tallas implementada en `assets/js/tallas.js`, con lógica pura separada del DOM.
-- Menú adaptable, acordeón, carrusel manual, lightbox y formulario validado.
-
-## Ejecutar pruebas unitarias
-Desde la carpeta del proyecto:
-
-```bash
-npm test
-npm run check
-```
-
-Las pruebas unitarias verifican los rangos de la función pura de tallas. No sustituyen las pruebas de navegador indicadas en `docs/03-pruebas-funcionales.md`.
-
-## Estructura
-```text
-alpaka-wasi/
-├── assets/css/        # Estilos propios
-├── assets/js/         # Scripts compartidos, catálogo y tallas
-├── assets/img/        # SVG de origen y WebP responsivos
-├── data/              # productos.json
-├── docs/              # Planificación, wireframes y evidencias
-├── tests/             # Pruebas unitarias de tallas
-├── reports/           # Reservado para reportes reales
-├── index.html ...     # Siete páginas
-├── sitemap.xml
-├── robots.txt
-├── package.json
-└── README.md
-```
-
-## Datos y límites
-La empresa, precios, productos, perfiles y testimonios son ficticios y de uso académico. Los rangos de tallas son una tabla didáctica de muestra y no deben presentarse como recomendación comercial validada. El formulario no envía ni almacena información. El botón de WhatsApp queda pendiente de un número autorizado; no se inventó uno.
-
-## Antes de publicar
-- Verificar que sitemap.xml y robots.txt apunten a la URL pública de GitHub Pages:
-  https://diegogood2004.github.io/alpaka-wasi-proyecto-final/
-- Revisar licencias y completar `docs/05-creditos-y-bitacora-ia.md`.
-- Ejecutar y registrar la matriz de pruebas.
-- Generar reportes reales de Lighthouse antes y después.
-- Ejecutar WAVE o axe y documentar las correcciones.
-- Comprobar dos navegadores y tres resoluciones.
-- Crear el historial Git real (15 o más commits, dos ramas y dos pull requests).
-
-## Transparencia sobre IA
-Se utilizó IA como apoyo para estructura, revisión y documentación. El equipo debe verificar, comprender y adaptar el código, registrar los prompts, correcciones y fuentes, y declarar su uso en el informe y README.
-
-## SEO
-- Las siete páginas incluyen títulos y metadescripciones.
-- `sitemap.xml` contiene las URL públicas de las siete páginas.
-- `robots.txt` permite el rastreo e identifica la ubicación del sitemap.
-- Sitio publicado mediante GitHub Pages:
-  https://diegogood2004.github.io/alpaka-wasi-proyecto-final/
-## Instalación y ejecución
-
-### Requisitos
-- Node.js
-- Visual Studio Code
-- Extensión Live Server (recomendada)
+## 3. Instalación y ejecución
 
 ### Preparar el proyecto
 
-Instalar las dependencias:
+Abre la carpeta del proyecto en Visual Studio Code y ejecuta:
 
 ```bash
 npm install
 npm run build:css
+```
+
+### Iniciar el sitio web
+
+1. Abre `index.html` en Visual Studio Code.
+2. Selecciona Open with Live Server.
+3. Navega por las siete páginas mediante el menú principal.
+
+No abras el catálogo directamente mediante `file://`, porque el navegador puede bloquear la lectura de `data/productos.json` mediante `fetch()`.
+
+### Comandos disponibles
+
+| Comando | Función |
+|---|---|
+| `npm run build:css` | Compila y minimiza Tailwind CSS. |
+| `npm run watch:css` | Observa cambios en los archivos de estilos. |
+| `npm run check` | Comprueba la sintaxis de los scripts JavaScript. |
+| `npm test` | Ejecuta las pruebas automatizadas del proyecto. |
+
+## 4. Páginas del sitio
+
+1. `index.html` — Inicio y presentación de la colección.
+2. `nosotros.html` — Historia del proyecto y proceso artesanal ilustrativo.
+3. `catalogo.html` — Catálogo dinámico de productos.
+4. `galeria.html` — Galería editorial con visor ampliado.
+5. `testimonios.html` — Carrusel de testimonios ficticios.
+6. `faq.html` — Preguntas frecuentes con respuestas desplegables.
+7. `contacto.html` — Formulario de demostración.
+
+## 5. Funcionalidades principales
+
+- Catálogo de 12 productos cargados desde `data/productos.json`.
+- Cuatro categorías de productos.
+- Filtros por categoría y color.
+- Búsqueda y ordenamiento.
+- Sistema de favoritos con almacenamiento local mediante `localStorage`.
+- Guía de tallas con validación de medidas.
+- Menú de navegación adaptable.
+- Galería con lightbox.
+- Carrusel de testimonios.
+- Acordeón de preguntas frecuentes.
+- Formulario de contacto con validación y respuesta de demostración.
+
+## 6. Diseño visual
+
+El rediseño utiliza una identidad visual denominada Andean Premium.
+
+Paleta principal:
+
+- Verde bosque: `#253D32`.
+- Verde salvia: `#788675`.
+- Terracota: `#B86A4A`.
+- Marfil natural: `#F5F1E9`.
+- Cacao: `#292722`.
+- Oro envejecido: `#B49A70`.
+
+Tipografías: Cormorant Garamond para encabezados y Nunito para textos generales.
+
+El diseño incluye adaptaciones para escritorio, tabletas y dispositivos móviles.
+
+## 7. Imágenes y recursos gráficos
+
+Las imágenes del proyecto utilizan formato WebP y variantes responsivas de 480 y 960 píxeles cuando están disponibles.
+
+Se emplean atributos `srcset`, `sizes`, dimensiones explícitas y carga diferida cuando corresponde.
+
+Las imágenes son recursos editoriales ilustrativos. Las imágenes generadas mediante inteligencia artificial representan modelos, escenas y productos ficticios; no constituyen fotografías documentales de clientes, artesanos, instalaciones o inventarios reales.
+
+Las imágenes no acreditan la composición ni la autenticidad comercial de ningún producto.
+
+## 8. Pruebas y validación
+
+Para ejecutar las pruebas automatizadas:
+
+```bash
+npm run check
+npm test
+```
+
+La última ejecución de validación del proyecto registró:
+
+- 20 pruebas aprobadas.
+- 0 pruebas fallidas.
+- Compilación CSS correcta.
+- Sintaxis JavaScript correcta.
+- Verificación de las siete páginas.
+- Comprobación de las rutas de recursos locales.
+
+Las pruebas automatizadas no sustituyen las comprobaciones manuales en navegador.
+
+La documentación de pruebas funcionales se encuentra en `docs/03-pruebas-funcionales.md`.
+
+## 9. Estructura del proyecto
+
+```text
+alpaka-wasi/
+├── assets/
+│   ├── css/
+│   ├── js/
+│   └── img/
+├── data/
+│   └── productos.json
+├── docs/
+├── reports/
+├── tests/
+├── index.html
+├── nosotros.html
+├── catalogo.html
+├── galeria.html
+├── testimonios.html
+├── faq.html
+├── contacto.html
+├── package.json
+├── package-lock.json
+├── tailwind.config.js
+├── sitemap.xml
+├── robots.txt
+└── README.md
+```
+
+## 10. SEO y publicación
+
+Las siete páginas incluyen:
+
+- Título y metadescripción.
+- Un encabezado principal H1.
+- Idioma español y configuración viewport.
+- URL canónica.
+- Metadatos Open Graph.
+- Metadatos Twitter Card.
+- Texto alternativo en las imágenes.
+
+El archivo `sitemap.xml` contiene las siete direcciones del sitio y `robots.txt` referencia el sitemap.
+
+Dirección base configurada para GitHub Pages:
+
+https://diegogood2004.github.io/alpaka-wasi-proyecto-final/
+
+La publicación de modificaciones requiere actualizar el repositorio y comprobar la versión desplegada.
+
+## 11. Limitaciones de la demostración académica
+
+Alpaka Wasi es una empresa ficticia desarrollada con fines educativos.
+
+- Los productos, precios, perfiles y testimonios son de muestra.
+- Los rangos de tallas son didácticos y no representan una tabla comercial validada.
+- El formulario valida y simula el resultado, pero no envía ni almacena datos.
+- El número de WhatsApp está pendiente de configuración con información autorizada.
+- No existe una pasarela de pagos ni un sistema real de pedidos.
+- La disponibilidad de productos no representa inventario comercial.
+
+## 12. Documentación académica
+
+La carpeta `docs/` contiene:
+
+- Planificación.
+- Mapa del sitio y wireframes.
+- Pruebas funcionales.
+- Accesibilidad, SEO y rendimiento.
+- Créditos y bitácora de IA.
+- Guion de sustentación.
+- Lista de comprobación para la entrega.
+
+La carpeta `reports/` está reservada para evidencias y reportes reales de auditoría. No deben presentarse resultados de Lighthouse, WAVE o axe que no hayan sido ejecutados y documentados.
+
+## 13. Transparencia sobre inteligencia artificial
+
+Se utilizó inteligencia artificial como herramienta de apoyo durante el desarrollo, revisión y generación de recursos visuales.
+
+El equipo debe revisar, comprender y adaptar el código, registrar los prompts y las modificaciones relevantes, y completar la bitácora correspondiente en `docs/05-creditos-y-bitacora-ia.md`.
+
+El historial de Git debe reflejar el trabajo efectivamente realizado. No deben inventarse commits, ramas ni solicitudes de integración.
+
+---
+
+**Alpaka Wasi — Proyecto Final de Desarrollo Web I**
+
+Puno, Perú.

@@ -9,13 +9,14 @@ module.exports = {
 
   theme: {
     extend: {
-      colors: {
-        wine: '#7A1F3D',
-        lake: '#1D5E73',
-        mustard: '#D9A12B',
-        wool: '#FAF5EF',
-        cacao: '#2D1E22'
-      },
+    colors: {
+  wine: '#253D32',
+  lake: '#788675',
+  mustard: '#B49A70',
+  wool: '#F5F1E9',
+  cacao: '#292722',
+  terracotta: '#B86A4A'
+},
       fontFamily: {
         display: ['Cormorant Garamond', 'serif'],
         sans: ['Nunito', 'sans-serif']
